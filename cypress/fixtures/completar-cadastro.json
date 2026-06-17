@@ -1,0 +1,17 @@
+﻿{
+  "usuario": {
+    "nome": "Maria Teste",
+    "dataNascimento": "15/06/1990",
+    "pais": "Brasil",
+    "cpf": "529.982.247-25"
+  },
+  "endereco": {
+    "cep": "79002-010",
+    "numero": "123",
+    "complemento": "Apto 1"
+  },
+  "dadosAcademicos": {
+    "nivelAcademico": "Doutorado",
+    "grandeArea": "Ciencias Exatas e da Terra"
+  }
+}
